@@ -1,0 +1,144 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: "Tajawal", sans-serif;
+  }
+}
+
+@layer utilities {
+  .gradient-text {
+    -webkit-text-fill-color: transparent;
+    background: linear-gradient(135deg, #f97316, #fbbf24);
+    -webkit-background-clip: text;
+    background-clip: text;
+  }
+  
+}
+
+@layer components {
+  .btn-primary {
+    cursor: pointer;
+    --tw-font-weight: var(--font-weight-semibold);
+    font-weight: var(--font-weight-semibold);
+    color: var(--color-white);
+    transition-property: all;
+    transition-timing-function: var(--tw-ease, var(--default-transition-timing-function));
+    --tw-duration: .3s;
+    justify-content: center;
+    align-items: center;
+    transition-duration: 0.3s;
+    display: inline-flex;
+    padding-inline: calc(var(--spacing) * 8);
+    padding-block: calc(var(--spacing) * 4);
+    background: linear-gradient(135deg, rgb(249, 115, 22), rgb(234, 88, 12));
+    border-radius: 3.40282e+38px;}
+
+    .btn-primary:hover {
+    transform: translateY(-2px);
+  }
+
+.btn-secondary {
+    cursor: pointer;
+    --tw-font-weight: var(--font-weight-semibold);
+    font-weight: var(--font-weight-semibold);
+    color: var(--color-white);
+    transition-property: all;
+    transition-timing-function: var(--tw-ease, var(--default-transition-timing-function));
+    --tw-duration: .3s;
+    background-color: rgba(0, 0, 0, 0);
+    justify-content: center;
+    align-items: center;
+    transition-duration: 0.3s;
+    display: inline-flex;
+    padding-inline: calc(var(--spacing) * 8);
+    padding-block: calc(var(--spacing) * 4);
+    border-width: 1px;
+    border-style: solid;
+    border-color: rgb(51, 51, 51);
+    border-image: none;
+    border-radius: 3.40282e+38px;
+}
+
+.btn-secondary:hover {
+    color: rgb(249, 115, 22);
+    background: rgba(249, 115, 22, 0.1);
+    border-color: rgb(249, 115, 22);
+  }
+
+  .section-label {
+    margin-bottom: calc(var(--spacing) * 6);
+    align-items: center;
+    font-size: var(--text-sm);
+    line-height: var(--tw-leading, var(--text-sm--line-height));
+    --tw-font-weight: var(--font-weight-medium);
+    font-weight: var(--font-weight-medium);
+    color: rgb(249, 115, 22);
+    display: inline-flex;
+    gap: calc(var(--spacing) * 2);
+    padding-inline: calc(var(--spacing) * 4);
+    padding-block: calc(var(--spacing) * 2);
+    background: rgba(249, 115, 22, 0.1);
+    border-width: 1px;
+    border-style: solid;
+    border-color: rgba(249, 115, 22, 0.3);
+    border-image: none;
+    border-radius: 3.40282e+38px;
+}
+
+.section-label::before {
+    content: "";
+    height: calc(var(--spacing) * 1.5);
+    width: calc(var(--spacing) * 1.5);
+    background: rgb(249, 115, 22);
+    border-radius: 3.40282e+38px;
+    animation: 2s ease 0s infinite normal none running pulse;
+}
+
+.glass-card {
+    border-radius: var(--radius-3xl);
+    background: rgba(22, 22, 22, 0.8);
+    border-width: 1px;
+    border-style: solid;
+    border-color: rgb(38, 38, 38);
+    border-image: none;
+}
+
+.section-title {
+    font-size: var(--text-4xl);
+    line-height: var(--tw-leading, var(--text-4xl--line-height));
+    --tw-leading: var(--leading-tight);
+    line-height: var(--leading-tight);
+    --tw-font-weight: var(--font-weight-bold);
+    font-weight: var(--font-weight-bold);
+    color: var(--color-white);
+}
+
+.section-subtitle {
+    margin-top: calc(var(--spacing) * 4);
+    font-size: var(--text-lg);
+    line-height: var(--tw-leading, var(--text-lg--line-height));
+    --tw-leading: var(--leading-relaxed);
+    line-height: var(--leading-relaxed);
+    color: var(--color-neutral-400);
+}
+
+.card {
+    border-radius: var(--radius-3xl);
+    transition-property: all;
+    transition-timing-function: var(--tw-ease, var(--default-transition-timing-function));
+    transition-duration: var(--tw-duration, var(--default-transition-duration));
+    --tw-duration: .5s;
+    background: #161616;
+    border: 1px solid #262626;
+    transition-duration: .5s;
+    overflow: hidden;
+}
+
+.card:hover {
+  border-color: #333;
+  transform: translateY(-4px);
+}
+
+}
+
