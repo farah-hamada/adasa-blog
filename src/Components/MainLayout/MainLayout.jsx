@@ -1,5 +1,5 @@
 import { Outlet } from "react-router";
-import Navbar from "../../components/Navbar/Navbar";
+import Navbar from "../../Components/Navbar/Navbar";
 import Footer from "../Footer/Footer";
 
 const MainLayout = () => {
